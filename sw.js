@@ -1,6 +1,6 @@
 /* 세법 OX 서비스 워커 — 앱 셸 오프라인 캐시 */
-var CACHE = 'sebeop-ox-v31';
-var ASSETS = ['./', './index.html', './bank.js?v=31', './manifest.json',
+var CACHE = 'sebeop-ox-v32';
+var ASSETS = ['./', './index.html', './bank.js?v=32', './manifest.json',
               './icon-192.png', './icon-512.png', './icon-maskable-512.png',
               './apple-touch-icon.png', './favicon-32.png'];
 
